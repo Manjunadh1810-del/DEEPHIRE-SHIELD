@@ -1,0 +1,9 @@
+[theme]
+base = "dark"
+primaryColor = "#22d3ee"
+backgroundColor = "#070b14"
+secondaryBackgroundColor = "#0e1526"
+textColor = "#e8eefc"
+
+[server]
+fileWatcherType = "none"
